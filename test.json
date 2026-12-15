@@ -1,0 +1,122 @@
+[
+  {
+    "id": "test10",
+    "category": "activity",
+    "question": "How many unique users viewed on days 2 through 6 inclusive?",
+    "gold": 24
+  },
+  {
+    "id": "test11",
+    "category": "revenue",
+    "question": "Total purchase dollars before refunds across all days?",
+    "gold": 626.81
+  },
+  {
+    "id": "test12",
+    "category": "conversion",
+    "question": "What percent of all viewers purchased at least once, regardless of order?",
+    "gold": 69.86301369863014
+  },
+  {
+    "id": "test13",
+    "category": "retention",
+    "question": "Among users who signed up on days 1\u20137, what percent viewed exactly seven days after signup?",
+    "gold": 43.18181818181818
+  },
+  {
+    "id": "test14",
+    "category": "refund",
+    "question": "Net dollars from organic users, purchases less refunds?",
+    "gold": 217.67
+  },
+  {
+    "id": "test15",
+    "category": "activity",
+    "question": "Mean daily unique viewers over days 1\u201314, including empty days?",
+    "gold": 15.5
+  },
+  {
+    "id": "test16",
+    "category": "conversion",
+    "question": "What percent of paid-channel signups purchased on a strictly later day than signup?",
+    "gold": 56.41025641025641
+  },
+  {
+    "id": "test17",
+    "category": "retention",
+    "question": "D7 view retention percent among all signups with a fully observed seventh day?",
+    "gold": 25.53191489361702
+  },
+  {
+    "id": "test18",
+    "category": "refund",
+    "question": "Refund dollars as a percent of gross purchase dollars?",
+    "gold": 26.033222591362126
+  },
+  {
+    "id": "test19",
+    "category": "revenue",
+    "question": "Change in gross dollars from days 1\u20137 to days 8\u201314 as percent of the first period?",
+    "gold": 72.40086686581151
+  },
+  {
+    "id": "test20",
+    "category": "activity",
+    "question": "How many distinct user-day pairs have at least two different view events?",
+    "gold": 67
+  },
+  {
+    "id": "test21",
+    "category": "conversion",
+    "question": "Paid minus organic buyer rates in percentage points among signups in each channel. Count any purchase.",
+    "gold": -6.1403508771929864
+  },
+  {
+    "id": "test22",
+    "category": "retention",
+    "question": "How many day 1\u20137 signups viewed at least once on days +1 through +7 relative to signup?",
+    "gold": 49
+  },
+  {
+    "id": "test23",
+    "category": "refund",
+    "question": "Mean net dollars per purchasing user including those fully refunded?",
+    "gold": 7.6535416666666665
+  },
+  {
+    "id": "test24",
+    "category": "revenue",
+    "question": "Mean gross dollars per purchase event on days 5\u201310 inclusive?",
+    "gold": 5.823333333333333
+  },
+  {
+    "id": "test25",
+    "category": "activity",
+    "question": "How many users viewed in both days 1\u20137 and days 8\u201314?",
+    "gold": 26
+  },
+  {
+    "id": "test26",
+    "category": "conversion",
+    "question": "Of all signups, what percent viewed but never purchased?",
+    "gold": 26.25
+  },
+  {
+    "id": "test27",
+    "category": "retention",
+    "question": "Among organic signups with full D1 follow-up, what percent viewed exactly one day later?",
+    "gold": 37.77777777777778
+  },
+  {
+    "id": "test28",
+    "category": "refund",
+    "question": "How many buyers had a positive gross purchase total and exactly zero net spend?",
+    "gold": 8
+  },
+  {
+    "id": "test29",
+    "category": "revenue",
+    "question": "What percent of gross purchase dollars came from users with two or more purchases?",
+    "gold": 68.90635171580024
+  }
+]

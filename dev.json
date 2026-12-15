@@ -1,0 +1,62 @@
+[
+  {
+    "id": "dev00",
+    "category": "activity",
+    "question": "Total number of view events?",
+    "gold": 284
+  },
+  {
+    "id": "dev01",
+    "category": "revenue",
+    "question": "Gross purchase dollars on day 14?",
+    "gold": 88.83
+  },
+  {
+    "id": "dev02",
+    "category": "conversion",
+    "question": "What percent of buyers have viewed?",
+    "gold": 94.33962264150944
+  },
+  {
+    "id": "dev03",
+    "category": "retention",
+    "question": "D1 view retention percentage for all signups?",
+    "gold": 32.5
+  },
+  {
+    "id": "dev04",
+    "category": "refund",
+    "question": "Total refund dollars?",
+    "gold": 133.74
+  },
+  {
+    "id": "dev05",
+    "category": "activity",
+    "question": "How many distinct users viewed on day 10?",
+    "gold": 27
+  },
+  {
+    "id": "dev06",
+    "category": "conversion",
+    "question": "How many organic signups never purchased?",
+    "gold": 12
+  },
+  {
+    "id": "dev07",
+    "category": "retention",
+    "question": "Among days 1\u20137 signups, what percent viewed exactly three days later?",
+    "gold": 23.25581395348837
+  },
+  {
+    "id": "dev08",
+    "category": "refund",
+    "question": "What percent of buyers received any refund?",
+    "gold": 40.42553191489362
+  },
+  {
+    "id": "dev09",
+    "category": "revenue",
+    "question": "Gross dollars per signup?",
+    "gold": 7.1751249999999995
+  }
+]
