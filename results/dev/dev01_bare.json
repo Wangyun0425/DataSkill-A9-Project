@@ -1,0 +1,84 @@
+{
+  "id": "dev01",
+  "arm": "bare",
+  "answer": 88.83,
+  "seconds": 0.6343387920060195,
+  "messages": [
+    {
+      "role": "system",
+      "content": "You have a read-only SQLite table events(eid INTEGER, uid INTEGER, day INTEGER, channel TEXT, event TEXT, cents INTEGER). Days 1\u201314 inclusive are completely observed. Each eid is one event and identical replay rows can occur. Each uid has one signup and one channel (paid or organic). Events are signup, view, purchase, refund. Purchase and refund cents are positive amounts. Dn means exactly n days after signup. Return percentages on 0\u2013100 scale, signed differences as requested. Keep at least four decimal places for fractional answers.\nEach turn reply with one JSON object only, either {\"sql\":\"SELECT ...\"} for up to 30 rows, or {\"answer\":number,\"reason\":\"brief calculation and evidence\"}. You have four turns including the final answer. On the fourth turn answer directly.\n"
+    },
+    {
+      "role": "user",
+      "content": "Gross purchase dollars on day 14?"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"sql\":\"SELECT SUM(cents) AS gross_cents FROM events WHERE day = 14 AND event = 'purchase'\"}"
+    },
+    {
+      "role": "user",
+      "content": "(['gross_cents'], [(8883,)])\nTurns remaining: 3"
+    },
+    {
+      "role": "assistant",
+      "content": "{\"answer\":88.83,\"reason\":\"Sum of purchase cents on day 14 = 8883 cents = $88.83.\"}"
+    }
+  ],
+  "trace": [
+    {
+      "object": "chat.completion",
+      "model": "deepseek-flash",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"sql\":\"SELECT SUM(cents) AS gross_cents FROM events WHERE day = 14 AND event = 'purchase'\"}"
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 184,
+        "completion_tokens": 27,
+        "total_tokens": 211,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 184
+      }
+    },
+    {
+      "object": "chat.completion",
+      "model": "deepseek-flash",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "{\"answer\":88.83,\"reason\":\"Sum of purchase cents on day 14 = 8883 cents = $88.83.\"}"
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "prompt_tokens": 232,
+        "completion_tokens": 29,
+        "total_tokens": 261,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 232
+      }
+    }
+  ],
+  "model": "deepseek-flash",
+  "skill_bytes": 0,
+  "csv_sha256": "c92510e79fb60e6de9dd65e5f9b8d1541e4df4eb74550094f0d73b6e4788d5f7",
+  "signature": "5cebcf0d8efcf500a58da7d9fedb33090e308650c2779770188323bfda650f5e"
+}
